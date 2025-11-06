@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">GeoQuizz</string>
+    <string name="question_text">a</string>
+    <string name="true_button">Verdadero</string>
+    <string name="false_button">Falso</string>
+    <string-array name="question_array">
+        <item>El Sol es un planeta</item>
+        <item>Miguel de Cervantes escribió “Don Quijote de la Mancha”</item>
+        <item>La electricidad viaja más rápido que la luz.</item>
+        <item>Un día tiene 24 horas.</item>
+        <item>El año 2025 es bisiesto</item>
+    </string-array>
+    <string name="Prev_button">Prev</string>
+    <string name="next_button">Next</string>
+
+    <string name="Correct_Toast">Correcto</string>
+    <string name="Incorrect_Toast">Incorrecto</string>
+
+</resources>
